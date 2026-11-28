@@ -1,5 +1,4 @@
- 
-<div align="center">
+ <div align="center">
 
 # Hey there! 👋 I'm Rishab R Shetty
 
@@ -99,7 +98,13 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RishabR07&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+### My GitHub Contribution Calendar
+
+<img src="https://ghchart.rshah.org/409ba5/RishabR07" alt="Rishab's GitHub Contribution Calendar" width="100%" />
+
+<br/>
+
+*Every contribution counts. Keep coding and keep growing! 🚀*
 
 </div>
 
@@ -109,9 +114,28 @@
 
 <div align="center">
 
+### Let's Connect and Collaborate!
+
+<a href="mailto:shettyrishab35@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/rishab-r-shetty-2a7bb943b">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://rishabshetty.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 <a href="https://github.com/RishabR07">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
+<br/><br/>
+
+📧 **Email:** shettyrishab35@gmail.com
+
+🌐 **Portfolio:** [rishabshetty.vercel.app](https://rishabshetty.vercel.app)
+
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/rishab-r-shetty-2a7bb943b)
 
 </div>
 
