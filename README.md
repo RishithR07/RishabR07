@@ -1,6 +1,6 @@
  <div align="center">
 
-# Hey there! 👋 I'm Rishab R Shetty
+# Hey there! 👋 I'm Rishith R Shetty
 
 ### 💻 Computer Science & Engineering Student | Full Stack Developer
 
