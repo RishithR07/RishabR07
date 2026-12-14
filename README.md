@@ -2,7 +2,7 @@
 
 # Hey there! 👋 I'm Rishith R Shetty
 
-### 💻 Computer Science & Engineering Student | Full Stack Developer
+### 💻 Computer Science & Engineering Student
 
 *Building, learning and exploring the world of technology.*
 
@@ -16,9 +16,9 @@
 ## 🚀 About Me
 
 - 🎓 Computer Science and Engineering student.
-- 💻 Interested in Full Stack Web Development.
-- 🌱 Currently improving my skills in Java, React and Backend Development.
-- 🔭 Working on web development projects and practical applications.
+- 💻 Interested in software development.
+- 🌱 Currently improving my skills in C and Java.
+- 🔭 Working on programming projects and practical applications.
 - 🧠 Exploring Data Structures, Algorithms and Software Engineering.
 - 🎯 Goal: Become a skilled software developer and build impactful applications.
 - ⚡ I believe in learning by building!
@@ -29,22 +29,12 @@
 
 ### Programming Languages
 <p>
-<img src="https://skillicons.dev/icons?i=c,java,js,html,css" />
-</p>
-
-### Frontend Development
-<p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite,bootstrap" />
-</p>
-
-### Backend Development & Database
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=c,java" />
 </p>
 
 ### Tools & Platforms
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel" />
+<img src="https://skillicons.dev/icons?i=github,vscode" />
 </p>
 
 ---
@@ -69,8 +59,8 @@
 
 </div>
 
-
 ---
+
 ## 🏆 GitHub Achievements
 
 <div align="center">
@@ -80,7 +70,6 @@
 </div>
 
 ---
-
 
 ## 💻 Featured Projects
 
@@ -102,8 +91,6 @@
 ### My GitHub Contribution Calendar
 
 <img src="https://ghchart.rshah.org/409ba5/RishabR07" alt="Rishab's GitHub Contribution Calendar" width="100%" />
-
-<br/>
 
 *Every contribution counts. Keep coding and keep growing! 🚀*
 
@@ -129,8 +116,6 @@
 <a href="https://github.com/RishabR07">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-<br/><br/>
 
 📧 **Email:** shettyrishab35@gmail.com
 
